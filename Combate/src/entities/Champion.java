@@ -51,7 +51,7 @@ public class Champion {
     }
 
     public void takeDamage(Champion enemy) {
-        if (this.armor > enemy.attack) {
+        if (this.armor >= enemy.attack) {
             this.life -= 1;
         } else {
             this.life += armor - enemy.attack;
